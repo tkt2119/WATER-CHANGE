@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#f7d774" stop-opacity="0.24"/>
+      <stop offset="0.42" stop-color="#315b69" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#150c12" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="vine" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M-10 122 C 35 74, 69 168, 138 78 C 159 49, 151 29, 124 22" fill="none" stroke="#b88a2a" stroke-opacity="0.23" stroke-width="4"/>
+      <path d="M44 96 C 20 86, 24 62, 51 67 C 69 70, 62 94, 44 96Z" fill="#9a2f31" fill-opacity="0.18"/>
+      <path d="M104 80 C 128 75, 134 101, 111 109 C 91 116, 87 88, 104 80Z" fill="#2f6f52" fill-opacity="0.18"/>
+      <circle cx="80" cy="80" r="2" fill="#e7c35b" fill-opacity="0.42"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#vine)"/>
+  <path d="M96 704 C 210 560, 278 664, 376 530 C 490 374, 582 604, 725 430 C 822 312, 922 448, 1090 210" fill="none" stroke="#f1c96f" stroke-opacity="0.12" stroke-width="12"/>
+  <path d="M150 130 C 258 74, 325 142, 390 110 C 506 54, 571 128, 650 105 C 791 64, 874 148, 1046 76" fill="none" stroke="#f6edc9" stroke-opacity="0.07" stroke-width="8"/>
+</svg>
